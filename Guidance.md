@@ -1,2 +1,0 @@
-# Welcome
-## Simulation Data
