@@ -1,3 +1,15 @@
+In general, if you open the project with RStudio, you only need the following 2 lines of code to complete the installation.
+
+```r
+# Install all required packages at once by {renv}
+renv::restore()
+
+# When prompted with the `Do you want to proceed? [y/N]:`, input y
+
+# Launch application
+shiny::runApp(appDir = "TCC-GUI/")
+```
+
 ```r
 R version 4.2.1 (2022-06-23) -- "Funny-Looking Kid"
 Copyright (C) 2022 The R Foundation for Statistical Computing
