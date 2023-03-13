@@ -10,6 +10,8 @@ renv::restore()
 shiny::runApp(appDir = "TCC-GUI/")
 ```
 
+The following is the record of one installation. There may be slight differences depending on the environment, and the records (logs) are for reference only.
+
 ```r
 R version 4.2.1 (2022-06-23) -- "Funny-Looking Kid"
 Copyright (C) 2022 The R Foundation for Statistical Computing
